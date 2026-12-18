@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Tachot – Développeur junior, BTS SIO SLAM</title>
+<meta name="description" content="Portfolio de Loan Tachot, étudiant en BTS SIO option SLAM et développeur junior : projets, parcours et compétences.">
+<meta name="theme-color" content="#140c26">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23140c26'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23ff8a3d' font-family='monospace'>{L}</text></svg>">
+<!-- Polices optionnelles : sans connexion, le site utilise les polices de secours -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Filtres décoratifs : bords déchirés des parchemins -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="torn1" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.03 0.045" numOctaves="4" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="torn2" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.04 0.03" numOctaves="4" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="18" xChannelSelector="G" yChannelSelector="R"/></filter>
+</svg>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="quest-bar" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="hud">
+  <a class="logo" href="#accueil" aria-label="Loan Tachot, retour à l'accueil">{L}</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Carte</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <a href="#profil">Profil</a>
+    <a href="#passions">Passions</a>
+    <a href="#projets">Quêtes</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#competences">Talents</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="hero" id="accueil">
+    <div class="planet" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Carnet d'exploration</p>
+        <h1>Loan Tachot</h1>
+        <p class="lead">Étudiant en BTS SIO option SLAM et développeur junior. Je construis des applications et des sites web, en quête de nouveaux territoires à explorer.</p>
+        <p class="actions">
+          <a class="btn primary" href="#projets">Voir mes quêtes</a>
+          <a class="btn" href="https://www.linkedin.com/in/loan-tachot/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a>
+        </p>
+      </div>
+      <pre class="code" aria-label="Fiche résumée du profil"><code><span class="c">// fiche d'explorateur</span>
+<span class="k">const</span> loan = {
+  poste: <span class="s">"développeur junior"</span>,
+  formation: <span class="s">"BTS SIO, option SLAM"</span>,
+  lycee: <span class="s">"Fulbert"</span>,
+  univers: [<span class="s">"Moyen Âge"</span>,
+            <span class="s">"Espace"</span>,
+            <span class="s">"Jeux vidéo"</span>],
+};</code></pre>
+    </div>
+    <!-- Château au crépuscule : forme décorative -->
+    <svg class="skyline" viewBox="0 0 1200 180" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <g fill="#0b061a">
+        <rect y="124" width="1200" height="60"/>
+        <path d="M0 118H1200" stroke="#0b061a" stroke-width="12" stroke-dasharray="16 14"/>
+        <rect x="90" y="66" width="62" height="120"/><path d="M84 60H158" stroke="#0b061a" stroke-width="12" stroke-dasharray="14 10"/>
+        <rect x="300" y="92" width="46" height="90"/><polygon points="294,92 323,48 352,92"/>
+        <rect x="500" y="48" width="200" height="140"/><path d="M494 42H706" stroke="#0b061a" stroke-width="12" stroke-dasharray="16 12"/>
+        <polygon points="520,48 545,0 570,48"/><polygon points="630,48 655,6 680,48"/>
+        <rect x="900" y="70" width="70" height="120"/><polygon points="892,70 935,18 978,70"/>
+        <rect x="1100" y="96" width="50" height="90"/><path d="M1094 90H1156" stroke="#0b061a" stroke-width="12" stroke-dasharray="12 10"/>
+      </g>
+      <g fill="#ff8a3d">
+        <rect x="116" y="92" width="8" height="14"/><rect x="319" y="112" width="8" height="12"/>
+        <rect x="560" y="80" width="9" height="16"/><rect x="626" y="80" width="9" height="16"/><rect x="590" y="120" width="9" height="16"/>
+        <rect x="931" y="96" width="8" height="14"/><rect x="1121" y="116" width="8" height="12"/>
+      </g>
+    </svg>
+  </section>
+
+  <section id="profil">
+    <div class="wrap">
+      <h2>Profil</h2>
+      <article class="scroll narrow">
+        <p class="drop">Je m'appelle Loan, j'étudie le BTS SIO option SLAM (solutions logicielles et applications métiers) au lycée Fulbert depuis 2025. J'ai passé un baccalauréat général avec les spécialités NSI et mathématiques, où j'ai découvert la programmation en créant des jeux en Python.</p>
+        <p>Je développe aujourd'hui en C#, en PHP avec Symfony et pour le web, et je travaille avec des bases de données. J'ai conçu et mis en ligne le site d'un club pendant mon stage.</p>
+        <p>Je souhaite continuer à développer mes compétences et acquérir de l’expérience dans le numérique. Je fonctionne par périodes : lorsqu’un sujet me motive, j’aime creuser, tester et apprendre en construisant.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="passions">
+    <div class="wrap">
+      <h2>Mes trois univers</h2>
+      <p class="intro">Ce sont eux qui ont dessiné ce portfolio : le parchemin, le ciel nocturne et l'interface de jeu.</p>
+      <div class="grid3">
+        <article class="scroll">
+          <h3><span class="ico" aria-hidden="true">⚔</span> Moyen Âge</h3>
+          <p>Les épées, les batailles rangées et la stratégie me plaisent autant que l’ambiance médiévale. Ces images inspirent les parchemins, les chroniques et l’esprit tactique du site.</p>
+        </article>
+        <article class="space-card">
+          <h3><span class="ico" aria-hidden="true">✦</span> Espace</h3>
+          <p>Je suis fasciné par la beauté de l’espace, les trous noirs et les échelles de grandeur vertigineuses. Le fond étoilé et les orbites donnent au site cette impression d’immensité.</p>
+        </article>
+        <article class="game-card">
+          <h3><span class="ico" aria-hidden="true">▶</span> Jeux vidéo</h3>
+          <p>J’aime les possibilités multiples, les mondes imaginaires et les histoires. Ces jeux inspirent le journal de quêtes et l’arbre de talents ; en NSI, j’ai aussi programmé le Jeu de la vie et un morpion en Python.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <div class="wrap">
+      <h2>Quêtes et projets</h2>
+      <div class="quests">
+        <article class="panel quest">
+          <p class="tag done">Stage · WordPress · mai–juin 2026</p>
+          <h3>Site web d'ESMP Cadence Stars</h3>
+          <p>Pendant deux mois de stage, j’ai créé le site web du club depuis zéro avec WordPress.</p>
+          <p><a href="https://esmp-cadence-stars.fr" target="_blank" rel="noopener">Visiter le site<span class="sr"> (nouvel onglet)</span></a></p>
+        </article>
+        <article class="panel quest">
+          <p class="tag">Application · C#</p>
+          <h3>LabBank, application de type bancaire</h3>
+          <p>Une application de type bancaire développée en C#.</p>
+          <p><a href="https://github.com/byAdr/LabBank" target="_blank" rel="noopener">Voir le dépôt GitHub<span class="sr"> (nouvel onglet)</span></a></p>
+        </article>
+        <article class="panel quest">
+          <p class="tag">Spécialité NSI</p>
+          <h3>Jeu de la vie et morpion</h3>
+          <p>Deux jeux réalisés en Python dans le cadre de la spécialité NSI : le Jeu de la vie et le morpion.</p>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/Loan-Tachot/" target="_blank" rel="noopener">Tous mes dépôts sur GitHub<span class="sr"> (nouvel onglet)</span></a></p>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <div class="wrap">
+      <h2>Parcours</h2>
+      <ol class="timeline">
+        <li class="orbit"><time>Mai et juin 2026</time><h3>Stage chez ESMP Cadence Stars</h3><p>Création du site web du club depuis zéro.</p></li>
+        <li class="orbit"><time>Depuis 2025</time><h3>BTS SIO, option SLAM</h3><p>Lycée Fulbert. Solutions logicielles et applications métiers.</p></li>
+        <li class="orbit"><time>2025</time><h3>Baccalauréat général</h3><p>Spécialités NSI et mathématiques.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="competences">
+    <div class="wrap">
+      <h2>Arbre de talents</h2>
+      <p class="intro">Les technologies que je pratique, regroupées par branche.</p>
+      <div class="grid3 tree">
+        <article class="game-card node"><h3>Applications</h3><ul class="chips"><li>C# <small>Confirmé · 2 ans</small></li><li>Python <small>Jeux en NSI</small></li></ul></article>
+        <article class="game-card node"><h3>Web</h3><ul class="chips"><li>PHP / Symfony <small>Intermédiaire · 1 an</small></li><li>Développement web</li></ul></article>
+        <article class="game-card node"><h3>Données</h3><ul class="chips"><li>Bases de données <small>Confirmé · 2 ans</small></li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <article class="scroll narrow">
+        <p>Une idée, une offre de stage ou simplement envie d'échanger ? Le plus simple est de m'écrire sur LinkedIn.</p>
+        <p class="actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/loan-tachot/" target="_blank" rel="noopener">Profil LinkedIn<span class="sr"> (nouvel onglet)</span></a>
+          <a class="btn" href="https://github.com/Loan-Tachot/" target="_blank" rel="noopener">Profil GitHub<span class="sr"> (nouvel onglet)</span></a>
+        </p>
+        <!-- E-mail volontairement absent : à ajouter ici seulement si Loan le souhaite. -->
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><span class="c">//</span> Loan Tachot, <span id="year">2026</span>. Carnet tenu à jour au fil des quêtes.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
